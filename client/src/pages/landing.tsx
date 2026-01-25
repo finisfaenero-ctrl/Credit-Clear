@@ -192,10 +192,6 @@ export default function LandingPage() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
              <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
-                <div className="text-4xl font-bold mb-2">98%</div>
-                <div className="text-blue-200">Success Rate</div>
-             </div>
-             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
                 <div className="text-4xl font-bold mb-2">&lt; 14 Days</div>
                 <div className="text-blue-200">Fastest Deletion</div>
              </div>
