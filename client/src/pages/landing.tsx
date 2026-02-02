@@ -63,7 +63,7 @@ export default function LandingPage() {
           >
             <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20">
               <Zap className="w-4 h-4" />
-              <span className="text-sm font-medium">Deletions in under 2 weeks</span>
+              <span className="text-sm font-medium">Deletions done right.</span>
             </motion.div>
             
             <motion.h1 variants={fadeIn} className="text-5xl md:text-7xl font-display font-extrabold tracking-tight leading-[1.1] text-foreground">
