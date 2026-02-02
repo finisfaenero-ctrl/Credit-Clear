@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import SiteNav from "@/components/SiteNav";
+import Footer from "@/components/Footer";
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
@@ -278,10 +279,7 @@ export default function LandingPage() {
          </div>
       </section>
       
-      <footer className="py-12 bg-background border-t border-border text-center text-muted-foreground text-sm">
-        <p>&copy; 2024 CreditClear Agency. All rights reserved.</p>
-        <p className="mt-2">FCRA Compliant • Secure Data Handling</p>
-      </footer>
+      <Footer />
     </div>
   );
 }

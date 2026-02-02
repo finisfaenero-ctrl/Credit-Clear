@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import SiteNav from "@/components/SiteNav";
+import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, HelpCircle, ArrowRight } from "lucide-react";
@@ -70,9 +71,7 @@ export default function FaqPage() {
         </div>
       </main>
 
-      <footer className="py-12 border-t border-border text-center text-muted-foreground text-sm">
-        <p data-testid="text-faq-footer">&copy; 2024 CreditClear Agency. All rights reserved.</p>
-      </footer>
+      <Footer />
     </div>
   );
 }

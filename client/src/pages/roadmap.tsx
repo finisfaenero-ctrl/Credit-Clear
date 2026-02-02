@@ -19,6 +19,7 @@ import {
   Calendar
 } from "lucide-react";
 import SiteNav from "@/components/SiteNav";
+import Footer from "@/components/Footer";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 
@@ -522,10 +523,7 @@ export default function RoadmapPage() {
         </div>
       </section>
 
-      <footer className="py-12 bg-background border-t border-border text-center text-muted-foreground text-sm">
-        <p>&copy; 2024 CreditClear Agency. All rights reserved.</p>
-        <p className="mt-2">FCRA Compliant • Secure Data Handling</p>
-      </footer>
+      <Footer />
     </div>
   );
 }

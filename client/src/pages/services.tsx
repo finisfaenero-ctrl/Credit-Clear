@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import SiteNav from "@/components/SiteNav";
+import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -359,9 +360,7 @@ export default function ServicesPage() {
         </section>
       </main>
 
-      <footer className="py-12 border-t border-border text-center text-muted-foreground text-sm">
-        <p data-testid="text-services-footer">&copy; 2024 CreditClear Agency. All rights reserved.</p>
-      </footer>
+      <Footer />
     </div>
   );
 }
