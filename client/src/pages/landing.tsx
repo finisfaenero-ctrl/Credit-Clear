@@ -181,23 +181,32 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Trust & Guarantee Section */}
-      <section className="py-24 px-6 bg-primary text-primary-foreground relative overflow-hidden">
+      {/* Free Credit Audit Lead Magnet */}
+      <section className="py-24 px-6 bg-primary text-primary-foreground relative overflow-hidden" data-testid="section-credit-audit">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
         <div className="container mx-auto relative z-10 text-center">
-          <ShieldCheck className="w-20 h-20 mx-auto mb-8 opacity-90" />
-          <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">60-Day Money Back Guarantee</h2>
+          <FileText className="w-20 h-20 mx-auto mb-8 opacity-90" />
+          <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">Free Professional Credit Audit</h2>
           <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto mb-12 leading-relaxed">
-            We are confident in our process. For stubborn cases, if we can't delete the account within 60 days, you get a full refund. No questions asked.
+            We'll pull your report and tell you the 3 biggest things holding you back—for free.
           </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-6">
-             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
-                <div className="text-4xl font-bold mb-2">&lt; 14 Days</div>
-                <div className="text-blue-200">Fastest Deletion</div>
-             </div>
+          <a href="#contact" className="inline-block" data-testid="link-audit-cta">
+            <Button size="lg" variant="secondary" className="h-16 px-12 text-xl font-semibold shadow-lg" data-testid="button-audit-cta">
+              Get Your Free Audit
+            </Button>
+          </a>
+          <div className="flex flex-col sm:flex-row justify-center gap-6 mt-12">
              <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
                 <div className="text-4xl font-bold mb-2">100%</div>
-                <div className="text-blue-200">FCRA Compliant</div>
+                <div className="text-blue-200">Free Analysis</div>
+             </div>
+             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                <div className="text-4xl font-bold mb-2">Top 3</div>
+                <div className="text-blue-200">Issues Identified</div>
+             </div>
+             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                <div className="text-4xl font-bold mb-2">No</div>
+                <div className="text-blue-200">Obligation</div>
              </div>
           </div>
         </div>
