@@ -6,6 +6,7 @@ import heroBg from "@/assets/hero-bg.png";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { Link } from "wouter";
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
@@ -34,7 +35,15 @@ export default function LandingPage() {
             </div>
             <span className="font-display font-bold text-xl tracking-tight text-foreground">CreditClear</span>
           </div>
-          <Button variant="default" size="sm" className="hidden md:flex" data-testid="nav-cta">Get Started</Button>
+          <div className="hidden md:flex items-center gap-2">
+            <Link href="/services" data-testid="link-nav-services" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+              Services
+            </Link>
+            <Link href="/faq" data-testid="link-nav-faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+              FAQ
+            </Link>
+            <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">Get Started</Button>
+          </div>
         </div>
       </nav>
 
