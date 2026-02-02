@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { registerChatRoutes } from "./replit_integrations/chat";
-import { db } from "./db";
+import { db } from "./db.js";
 import { leads, insertLeadSchema } from "@shared/schema";
 import { desc } from "drizzle-orm";
 import { z } from "zod";
