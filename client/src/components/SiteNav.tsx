@@ -36,6 +36,13 @@ export default function SiteNav({ variant = "subpage" }: SiteNavProps) {
             Services
           </Link>
           <Link
+            href="/roadmap"
+            data-testid="link-nav-roadmap"
+            className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Homebuyer's Roadmap
+          </Link>
+          <Link
             href="/faq"
             data-testid="link-nav-faq"
             className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
