@@ -1,10 +1,19 @@
 import type { Express, Request, Response } from "express";
 import OpenAI from "openai";
 import { chatStorage } from "./storage";
+import { z } from "zod";
 
 const openai = new OpenAI({
   apiKey: process.env.AI_INTEGRATIONS_OPENAI_API_KEY,
   baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL,
+});
+
+const sendMessageSchema = z.object({
+  content: z.string().min(1, "Message content is required"),
+});
+
+const createConversationSchema = z.object({
+  title: z.string().optional(),
 });
 
 export function registerChatRoutes(app: Express): void {
@@ -38,10 +47,13 @@ export function registerChatRoutes(app: Express): void {
   // Create new conversation
   app.post("/api/conversations", async (req: Request, res: Response) => {
     try {
-      const { title } = req.body;
-      const conversation = await chatStorage.createConversation(title || "New Chat");
+      const validated = createConversationSchema.parse(req.body);
+      const conversation = await chatStorage.createConversation(validated.title || "New Chat");
       res.status(201).json(conversation);
     } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ error: "Invalid data", details: error.errors });
+      }
       console.error("Error creating conversation:", error);
       res.status(500).json({ error: "Failed to create conversation" });
     }
@@ -63,7 +75,8 @@ export function registerChatRoutes(app: Express): void {
   app.post("/api/conversations/:id/messages", async (req: Request, res: Response) => {
     try {
       const conversationId = parseInt(String(req.params.id));
-      const { content } = req.body;
+      const validated = sendMessageSchema.parse(req.body);
+      const content = validated.content;
 
       // Save user message
       await chatStorage.createMessage(conversationId, "user", content);

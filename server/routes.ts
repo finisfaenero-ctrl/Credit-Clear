@@ -3,8 +3,9 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { registerChatRoutes } from "./replit_integrations/chat";
 import { db } from "./db";
-import { leads } from "@shared/schema";
+import { leads, insertLeadSchema } from "@shared/schema";
 import { desc } from "drizzle-orm";
+import { z } from "zod";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -14,16 +15,19 @@ export async function registerRoutes(
 
   app.post("/api/leads", async (req, res) => {
     try {
-      const { conversationId, name, email, phone, notes } = req.body;
+      const validated = insertLeadSchema.parse(req.body);
       const [lead] = await db.insert(leads).values({
-        conversationId,
-        name,
-        email: email || null,
-        phone: phone || null,
-        notes: notes || null,
+        conversationId: validated.conversationId || null,
+        name: validated.name,
+        email: validated.email || null,
+        phone: validated.phone || null,
+        notes: validated.notes || null,
       }).returning();
       res.status(201).json(lead);
     } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ error: "Invalid lead data", details: error.errors });
+      }
       console.error("Error creating lead:", error);
       res.status(500).json({ error: "Failed to create lead" });
     }
