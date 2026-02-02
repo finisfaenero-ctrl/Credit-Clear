@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, Clock, ShieldCheck, ArrowRight, Zap, AlertTriangle, FileText } from "lucide-react";
 import heroBg from "@/assets/hero-bg.png";
+import heroVideo from "@/assets/videos/hero-bg.mp4";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -84,7 +85,17 @@ export default function LandingPage() {
             className="relative lg:h-[600px] hidden lg:flex items-center justify-center"
           >
             <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-white/20">
-               <img src={heroBg} alt="Financial Freedom" className="w-full h-full object-cover" />
+               <video 
+                 autoPlay 
+                 loop 
+                 muted 
+                 playsInline
+                 className="w-full h-full object-cover"
+                 poster={heroBg}
+               >
+                 <source src={heroVideo} type="video/mp4" />
+                 <img src={heroBg} alt="Financial Freedom" className="w-full h-full object-cover" />
+               </video>
                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
                
                {/* Floating Cards Mockup */}
