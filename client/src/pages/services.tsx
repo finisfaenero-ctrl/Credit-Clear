@@ -138,14 +138,16 @@ export default function ServicesPage() {
             </motion.p>
 
             <motion.div variants={fadeIn} className="mt-8 flex flex-col sm:flex-row gap-3">
-              <Button
-                size="lg"
-                className="h-12 px-7 shadow-lg shadow-primary/25"
-                data-testid="button-services-cta"
-              >
-                Get a Free Analysis
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
+              <a href="/#contact" className="inline-flex" data-testid="link-services-free-analysis">
+                <Button
+                  size="lg"
+                  className="h-12 px-7 shadow-lg shadow-primary/25"
+                  data-testid="button-services-cta"
+                >
+                  Get a Free Analysis
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </a>
               <a href="/faq" className="inline-flex" data-testid="link-services-view-faq">
                 <Button
                   size="lg"

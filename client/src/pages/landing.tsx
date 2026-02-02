@@ -42,7 +42,18 @@ export default function LandingPage() {
             <Link href="/faq" data-testid="link-nav-faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
               FAQ
             </Link>
-            <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">Get Started</Button>
+            <a
+              href="tel:+15551234567"
+              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+              data-testid="link-nav-phone"
+            >
+              (555) 123-4567
+            </a>
+            <a href="#contact" className="inline-flex" data-testid="link-nav-get-started">
+              <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">
+                Get Started
+              </Button>
+            </a>
           </div>
         </div>
       </nav>
@@ -77,12 +88,16 @@ export default function LandingPage() {
             </motion.p>
             
             <motion.div variants={fadeIn} className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="h-14 px-8 text-lg shadow-lg shadow-primary/25" data-testid="hero-cta-primary">
-                Start Free Analysis
-              </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg bg-background/50 backdrop-blur-sm" data-testid="hero-cta-secondary">
-                View Our Process
-              </Button>
+              <a href="#contact" className="inline-flex" data-testid="link-hero-cta-primary">
+                <Button size="lg" className="h-14 px-8 text-lg shadow-lg shadow-primary/25" data-testid="hero-cta-primary">
+                  Start Free Analysis
+                </Button>
+              </a>
+              <a href="#process" className="inline-flex" data-testid="link-hero-cta-secondary">
+                <Button size="lg" variant="outline" className="h-14 px-8 text-lg bg-background/50 backdrop-blur-sm" data-testid="hero-cta-secondary">
+                  View Our Process
+                </Button>
+              </a>
             </motion.div>
             
             <motion.div variants={fadeIn} className="pt-4 flex items-center gap-8 text-sm text-muted-foreground">
@@ -139,7 +154,7 @@ export default function LandingPage() {
       </section>
 
       {/* Timeline Section */}
-      <section className="py-24 bg-secondary/30 relative">
+      <section id="process" className="py-24 bg-secondary/30 relative" data-testid="section-process">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 text-foreground">Clear and Upfront Timelines</h2>
@@ -213,7 +228,7 @@ export default function LandingPage() {
       </section>
 
       {/* Contact Section */}
-      <section className="py-24 px-6">
+      <section id="contact" className="py-24 px-6" data-testid="section-contact">
          <div className="container mx-auto max-w-4xl">
             <div className="bg-card shadow-2xl rounded-3xl overflow-hidden border border-border flex flex-col md:flex-row">
                <div className="p-12 md:w-1/2 bg-muted/30">

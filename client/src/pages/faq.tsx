@@ -38,10 +38,12 @@ export default function FaqPage() {
                   Back to Services
                 </Button>
               </a>
-              <Button className="shadow-lg shadow-primary/25" data-testid="button-faq-cta">
-                Start Free Analysis
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
+              <a href="/#contact" className="inline-flex" data-testid="link-faq-free-analysis">
+                <Button className="shadow-lg shadow-primary/25" data-testid="button-faq-cta">
+                  Start Free Analysis
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </a>
             </div>
           </motion.div>
         </div>
