@@ -6,7 +6,7 @@ import heroBg from "@/assets/hero-bg.png";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Link } from "wouter";
+import SiteNav from "@/components/SiteNav";
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
@@ -26,37 +26,7 @@ const stagger = {
 export default function LandingPage() {
   return (
     <div className="min-h-screen bg-background font-sans overflow-x-hidden">
-      {/* Navigation */}
-      <nav className="fixed w-full z-50 bg-background/80 backdrop-blur-md border-b border-border/40">
-        <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <ShieldCheck className="w-5 h-5 text-primary-foreground" />
-            </div>
-            <span className="font-display font-bold text-xl tracking-tight text-foreground">CreditClear</span>
-          </div>
-          <div className="hidden md:flex items-center gap-2">
-            <Link href="/services" data-testid="link-nav-services" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-              Services
-            </Link>
-            <Link href="/faq" data-testid="link-nav-faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-              FAQ
-            </Link>
-            <a href="#contact" className="inline-flex" data-testid="link-nav-get-started">
-              <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">
-                Get Started
-              </Button>
-            </a>
-            <a
-              href="tel:+15551234567"
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-              data-testid="link-nav-phone"
-            >
-              (555) 123-4567
-            </a>
-          </div>
-        </div>
-      </nav>
+      <SiteNav variant="home" />
 
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 px-6 overflow-hidden">
@@ -74,7 +44,7 @@ export default function LandingPage() {
           >
             <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20">
               <Zap className="w-4 h-4" />
-              <span className="text-sm font-medium">Deletions done right.</span>
+              <span className="text-sm font-medium">Deletions done right</span>
             </motion.div>
             
             <motion.h1 variants={fadeIn} className="text-5xl md:text-7xl font-display font-extrabold tracking-tight leading-[1.1] text-foreground">

@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
+import SiteNav from "@/components/SiteNav";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -95,6 +97,7 @@ const whyChoose = [
 export default function ServicesPage() {
   return (
     <div className="min-h-screen bg-background">
+      <SiteNav variant="subpage" />
       <header className="relative pt-28 pb-14 md:pt-32 md:pb-16 border-b border-border/50 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute -top-24 right-[-120px] h-[520px] w-[520px] rounded-full bg-primary/18 blur-[110px]" />
@@ -148,7 +151,7 @@ export default function ServicesPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </a>
-              <a href="/faq" className="inline-flex" data-testid="link-services-view-faq">
+              <Link href="/faq" className="inline-flex" data-testid="link-services-view-faq">
                 <Button
                   size="lg"
                   variant="outline"
@@ -157,7 +160,7 @@ export default function ServicesPage() {
                 >
                   View FAQs
                 </Button>
-              </a>
+              </Link>
             </motion.div>
           </motion.div>
         </div>
@@ -305,7 +308,7 @@ export default function ServicesPage() {
                 Straight answers to the questions we hear most.
               </p>
             </div>
-            <a
+            <Link
               href="/faq"
               className="inline-flex"
               data-testid="link-services-faq"
@@ -318,7 +321,7 @@ export default function ServicesPage() {
                 Go to FAQ Page
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-            </a>
+            </Link>
           </div>
 
           <div className="mt-8 grid md:grid-cols-3 gap-6">

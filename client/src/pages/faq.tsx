@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import SiteNav from "@/components/SiteNav";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, HelpCircle, ArrowRight } from "lucide-react";
@@ -11,6 +12,7 @@ const fadeIn = {
 export default function FaqPage() {
   return (
     <div className="min-h-screen bg-background">
+      <SiteNav variant="subpage" />
       <header className="pt-28 pb-14 border-b border-border/50">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" animate="visible" variants={fadeIn} className="max-w-3xl">
