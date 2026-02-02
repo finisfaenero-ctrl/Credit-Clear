@@ -7,6 +7,9 @@ import LandingPage from "@/pages/landing";
 import ServicesPage from "@/pages/services";
 import FaqPage from "@/pages/faq";
 import RoadmapPage from "@/pages/roadmap";
+import CreditReportWalkthroughPage from "@/pages/credit-report-walkthrough";
+import DisputeChecklistPage from "@/pages/dispute-checklist";
+import GlossaryPage from "@/pages/glossary";
 import NotFound from "@/pages/not-found";
 import { ChatWidget } from "@/components/ChatWidget";
 
@@ -17,6 +20,9 @@ function Router() {
       <Route path="/services" component={ServicesPage} />
       <Route path="/faq" component={FaqPage} />
       <Route path="/roadmap" component={RoadmapPage} />
+      <Route path="/credit-report-walkthrough" component={CreditReportWalkthroughPage} />
+      <Route path="/dispute-checklist" component={DisputeChecklistPage} />
+      <Route path="/glossary" component={GlossaryPage} />
       <Route component={NotFound} />
     </Switch>
   );
