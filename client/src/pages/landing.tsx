@@ -42,17 +42,17 @@ export default function LandingPage() {
             <Link href="/faq" data-testid="link-nav-faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
               FAQ
             </Link>
+            <a href="#contact" className="inline-flex" data-testid="link-nav-get-started">
+              <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">
+                Get Started
+              </Button>
+            </a>
             <a
               href="tel:+15551234567"
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
               data-testid="link-nav-phone"
             >
               (555) 123-4567
-            </a>
-            <a href="#contact" className="inline-flex" data-testid="link-nav-get-started">
-              <Button variant="default" size="sm" className="ml-2" data-testid="nav-cta">
-                Get Started
-              </Button>
             </a>
           </div>
         </div>
