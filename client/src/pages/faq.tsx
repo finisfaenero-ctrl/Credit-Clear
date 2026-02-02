@@ -34,12 +34,6 @@ export default function FaqPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/services" className="inline-flex" data-testid="link-faq-back-services">
-                <Button variant="outline" className="bg-background/60" data-testid="button-faq-back">
-                  <ArrowLeft className="mr-2 h-4 w-4" />
-                  Back to Services
-                </Button>
-              </a>
               <a href="/#contact" className="inline-flex" data-testid="link-faq-free-analysis">
                 <Button className="shadow-lg shadow-primary/25" data-testid="button-faq-cta">
                   Start Free Analysis

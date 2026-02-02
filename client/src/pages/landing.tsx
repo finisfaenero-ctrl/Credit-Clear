@@ -63,11 +63,6 @@ export default function LandingPage() {
                   Start Free Analysis
                 </Button>
               </a>
-              <a href="#process" className="inline-flex" data-testid="link-hero-cta-secondary">
-                <Button size="lg" variant="outline" className="h-14 px-8 text-lg bg-background/50 backdrop-blur-sm" data-testid="hero-cta-secondary">
-                  View Our Process
-                </Button>
-              </a>
             </motion.div>
             
             <motion.div variants={fadeIn} className="pt-4 flex items-center gap-8 text-sm text-muted-foreground">
