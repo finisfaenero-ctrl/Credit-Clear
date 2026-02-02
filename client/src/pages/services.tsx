@@ -146,14 +146,16 @@ export default function ServicesPage() {
                 Get a Free Analysis
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="h-12 px-7 bg-background/60 backdrop-blur"
-                data-testid="button-services-secondary"
-              >
-                View FAQs
-              </Button>
+              <a href="/faq" className="inline-flex" data-testid="link-services-view-faq">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="h-12 px-7 bg-background/60 backdrop-blur"
+                  data-testid="button-services-secondary"
+                >
+                  View FAQs
+                </Button>
+              </a>
             </motion.div>
           </motion.div>
         </div>
@@ -208,9 +210,9 @@ export default function ServicesPage() {
                         </h3>
                         <p
                           className="mt-2 text-sm text-primary/90 font-medium"
-                          data-testid={`text-service-keywords-${s.id}`}
+                          data-testid={`text-service-terms-${s.id}`}
                         >
-                          Keywords: {s.keywords}
+                          {s.keywords}
                         </p>
                         <p
                           className="mt-3 text-muted-foreground leading-relaxed"
@@ -301,14 +303,20 @@ export default function ServicesPage() {
                 Straight answers to the questions we hear most.
               </p>
             </div>
-            <Button
-              variant="outline"
-              className="bg-background/60 backdrop-blur"
-              data-testid="button-services-faq-link"
+            <a
+              href="/faq"
+              className="inline-flex"
+              data-testid="link-services-faq"
             >
-              Go to FAQ Page
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
+              <Button
+                variant="outline"
+                className="bg-background/60 backdrop-blur"
+                data-testid="button-services-faq-link"
+              >
+                Go to FAQ Page
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </a>
           </div>
 
           <div className="mt-8 grid md:grid-cols-3 gap-6">
@@ -317,8 +325,8 @@ export default function ServicesPage() {
                 <h3 className="font-semibold text-foreground" data-testid="text-faq-q-1">
                   How long does it take to see results?
                 </h3>
-                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-k-1">
-                  Keyword: Credit repair timeline
+                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-term-1">
+                  Credit repair timeline
                 </p>
               </CardContent>
             </Card>
@@ -327,8 +335,8 @@ export default function ServicesPage() {
                 <h3 className="font-semibold text-foreground" data-testid="text-faq-q-2">
                   Can I fix my credit myself?
                 </h3>
-                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-k-2">
-                  Keyword: DIY credit repair vs. professional agency
+                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-term-2">
+                  DIY credit repair vs. professional agency
                 </p>
               </CardContent>
             </Card>
@@ -337,8 +345,8 @@ export default function ServicesPage() {
                 <h3 className="font-semibold text-foreground" data-testid="text-faq-q-3">
                   Will this help me get a mortgage?
                 </h3>
-                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-k-3">
-                  Keyword: Credit score for home buying
+                <p className="mt-2 text-sm text-muted-foreground" data-testid="text-faq-term-3">
+                  Credit score for home buying
                 </p>
               </CardContent>
             </Card>

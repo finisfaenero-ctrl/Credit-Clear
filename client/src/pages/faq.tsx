@@ -32,10 +32,12 @@ export default function FaqPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <Button variant="outline" className="bg-background/60" data-testid="button-faq-back">
-                <ArrowLeft className="mr-2 h-4 w-4" />
-                Back to Services
-              </Button>
+              <a href="/services" className="inline-flex" data-testid="link-faq-back-services">
+                <Button variant="outline" className="bg-background/60" data-testid="button-faq-back">
+                  <ArrowLeft className="mr-2 h-4 w-4" />
+                  Back to Services
+                </Button>
+              </a>
               <Button className="shadow-lg shadow-primary/25" data-testid="button-faq-cta">
                 Start Free Analysis
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -94,8 +96,8 @@ function FaqCard({
         <h3 className="text-lg font-semibold text-foreground" data-testid={`text-faq-question-${id}`}>
           {question}
         </h3>
-        <p className="mt-2 text-sm text-primary/90 font-medium" data-testid={`text-faq-keyword-${id}`}>
-          Keyword: {keyword}
+        <p className="mt-2 text-sm text-primary/90 font-medium" data-testid={`text-faq-term-${id}`}>
+          {keyword}
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed" data-testid={`text-faq-answer-${id}`}>
           {answer}
