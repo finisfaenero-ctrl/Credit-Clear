@@ -7,6 +7,7 @@ import LandingPage from "@/pages/landing";
 import ServicesPage from "@/pages/services";
 import FaqPage from "@/pages/faq";
 import NotFound from "@/pages/not-found";
+import { ChatWidget } from "@/components/ChatWidget";
 
 function Router() {
   return (
@@ -25,6 +26,7 @@ function App() {
       <TooltipProvider>
         <Toaster />
         <Router />
+        <ChatWidget />
       </TooltipProvider>
     </QueryClientProvider>
   );
