@@ -173,7 +173,7 @@ export default function LandingPage() {
               days="45 - 60" 
               label="Days"
               title="Stubborn Cases"
-              description="Worst case scenarios. If not deleted within 60 days, you get your money back."
+              description="Worst case scenarios. If not deleted in 60 days, we don't give up—we escalate to a Legal Audit."
               icon={<AlertTriangle className="w-6 h-6 text-orange-500" />}
               color="border-orange-500/50"
               bg="bg-orange-500/5"
