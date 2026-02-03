@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="py-12 bg-background border-t border-border">
       <div className="container mx-auto px-6">
         <div className="text-center text-muted-foreground text-sm space-y-4">
-          <p>&copy; 2024 CreditClear Agency. All rights reserved.</p>
+          <p>&copy; 2026 CreditClear Agency. All rights reserved.</p>
           <p>FCRA Compliant • Secure Data Handling</p>
           
           <div className="max-w-3xl mx-auto pt-6 border-t border-border/50 mt-6">
