@@ -130,40 +130,31 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Timeline Section */}
+      {/* The Procedural Roadmap Section */}
       <section id="process" className="py-24 bg-secondary/30 relative" data-testid="section-process">
         <div className="container mx-auto px-6">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 text-foreground">Clear and Upfront Timelines</h2>
-            <p className="text-lg text-muted-foreground">
-              We don't overpromise. We deliver. Your negatives should be gone in 30-45 days on average. Here is exactly what to expect.
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 text-foreground">The Procedural Roadmap</h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Our process follows the strict procedural requirements of the FCRA. Our internal workflow ensures your file is moved through the following phases without delay.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <TimelineCard 
-              days="5 - 10" 
-              label="Business Days"
-              title="Paid in Full / Overpaid"
-              description="Simple resolution for accounts that are already paid or overpaid."
-              icon={<Zap className="w-6 h-6 text-yellow-500" />}
-              color="border-yellow-500/50"
-              bg="bg-yellow-500/5"
-            />
-            <TimelineCard 
-              days="15 - 30" 
+              days="1 - 7" 
               label="Days"
-              title="Disputes Filed"
-              description="Accelerated processing for accounts with disputes already filed before we take over."
+              title="Phase 1: Initial Audit"
+              description="Comprehensive analysis of your credit report to identify potential reporting violations."
               icon={<FileText className="w-6 h-6 text-blue-500" />}
               color="border-blue-500/50"
               bg="bg-blue-500/5"
             />
             <TimelineCard 
-              days="30 - 45" 
+              days="15 - 30" 
               label="Days"
-              title="Standard Charged-Off"
-              description="Delinquent accounts with no prior disputes. Includes full FCRA 30-day investigation window."
+              title="Phase 2: Formal Challenge"
+              description="All identified disputes are filed via certified mail to start the bureau's 30-day legal clock."
               icon={<Clock className="w-6 h-6 text-primary" />}
               color="border-primary/50"
               bg="bg-primary/5"
@@ -172,12 +163,18 @@ export default function LandingPage() {
             <TimelineCard 
               days="45 - 60" 
               label="Days"
-              title="Stubborn Cases"
-              description="Worst case scenarios. If not deleted in 60 days, we don't give up—we escalate to a Legal Audit."
+              title="Phase 3: Statutory Review"
+              description="We analyze the bureau's responses. If they fail to provide evidence of accuracy, your file is immediately escalated for a Legal Compliance Audit."
               icon={<AlertTriangle className="w-6 h-6 text-orange-500" />}
               color="border-orange-500/50"
               bg="bg-orange-500/5"
             />
+          </div>
+
+          <div className="text-center mt-12 max-w-2xl mx-auto">
+            <p className="text-sm text-muted-foreground italic">
+              Our mission focuses on action—what we can control—rather than bureau results.
+            </p>
           </div>
         </div>
       </section>
