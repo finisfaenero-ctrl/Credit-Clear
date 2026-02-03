@@ -56,7 +56,7 @@ export default function LandingPage() {
             
             <motion.p variants={fadeIn} className="text-xl text-muted-foreground max-w-lg leading-relaxed">
               We specialize in clearing delinquent accounts that damage your score. 
-              <span className="text-foreground font-medium"> Fast, legal, and guaranteed.</span>
+              <span className="text-foreground font-medium"> Fast, legal, and effective.</span>
             </motion.p>
             
             <motion.div variants={fadeIn} className="flex flex-col sm:flex-row gap-4">
@@ -74,7 +74,7 @@ export default function LandingPage() {
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-primary" />
-                <span>Money Back Guarantee</span>
+                <span>Legal Compliance Experts</span>
               </div>
             </motion.div>
           </motion.div>
